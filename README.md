@@ -6,6 +6,8 @@
 
 A pixel-art personal finance tracker. Fully offline, no accounts, no ads, no cloud. Your data lives on your device.
 
+📱 [Download on Google Play](https://play.google.com/store/apps/details?id=com.fib.financebuddy) · **70+ installs**
+
 ---
 
 ## Features
